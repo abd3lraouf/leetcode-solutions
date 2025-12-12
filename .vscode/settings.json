@@ -1,0 +1,11 @@
+{
+  "editor.quickSuggestions": false,
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.parameterHints.enabled": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none",
+  "editor.hover.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "kotlin.languageServer.enabled": false,
+  "kotlin.debugAdapter.enabled": false
+}
